@@ -36,7 +36,7 @@ Responda às perguntas aceitando os padrões. No fim, o terminal mostra o endere
 
 - Abra o endereço em uma janela anônima para conferir que a página abre sem login.
 - Teste em um celular.
-- Coloque o endereço no e-mail de convite aos especialistas, no lugar de `[link da página]`.
+- Confira se o endereço citado na dissertação (seção 5) abre esta versão.
 
 ## O que funciona fora do Claude
 
@@ -44,8 +44,19 @@ Responda às perguntas aceitando os padrões. No fim, o terminal mostra o endere
 - **Baixar Word**: cada modelo pode ser baixado como arquivo `.doc`, que abre no Word e no Google Docs.
 - As respostas do autodiagnóstico ficam guardadas apenas no navegador de quem responde. Nada é enviado a um servidor.
 
-## Cuidados durante a coleta
+## Esta versão (após a avaliação por especialistas)
 
-- Não altere a página enquanto os especialistas estiverem avaliando. A banca precisa saber exatamente qual versão foi avaliada.
-- Guarde uma cópia do `index.html` publicado (por exemplo, `index_versao_avaliada.html`) para o material suplementar.
+Esta versão incorpora à página os ajustes do framework decorrentes da avaliação por especialistas (dissertação v13, Quadro 20):
+
+- **Autodiagnóstico**: empresas com vários usos de IA respondem pelo conjunto dos usos do inventário, e não pela média.
+- **Matriz de classificação**: a matriz define o nível mínimo, que pode ser elevado por fatores de risco tecnológico.
+- **Plano de ação**: os prazos são referência, e as ações dos usos de nível crítico já em operação são antecipadas.
+- **Ciclo**: riscos da IA generativa considerados nas etapas 3 e 5.
+- **Indicadores e modelos**: indicador de adesão dos usuários e de benefício percebido (também no painel de indicadores) e campo de estágio do uso no inventário.
+- **Nota 2**: critério dos pesos do índice de exposição.
+
+Antes de publicar esta versão no mesmo endereço, guarde uma cópia do `index.html` que estava publicado durante a coleta (por exemplo, `index_versao_avaliada.html`): é a versão avaliada, que vai para o material suplementar (seção 3.10 da dissertação) e deixa de ficar online quando esta for publicada.
+
+## Indexação
+
 - Por ser provisória, a página pede aos buscadores que não a indexem. Quando quiser torná-la pública, apague o `robots.txt`, retire o bloco `headers` do `vercel.json` e a linha `<meta name="robots" ...>` do `index.html`.
